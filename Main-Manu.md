@@ -2,25 +2,8 @@
 
 
 
-|Click|mm|
+|Type of topic| Click |
 ----|-----
 | Idea(concept) |[Click ](https://)|
 | Function(Task) |[Click ](https://)|
 | Hints(Reference) |[Click ](https://)|
-
-# Idea(concept)
-
-
-***
-
-# Function(Task)
-
-
-***
-
-# Hints(Reference)
-
-
-***
-
-# Summary
