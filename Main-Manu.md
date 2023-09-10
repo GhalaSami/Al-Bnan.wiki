@@ -4,6 +4,6 @@
 
 |Type of topic| Click |
 ----|-----
-| Idea(concept) |[Click ](https://)|
+| Idea(concept) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Idea(concept))|
 | Function(Task) |[Click ](https://)|
 | Hints(Reference) |[Click ](https://)|
