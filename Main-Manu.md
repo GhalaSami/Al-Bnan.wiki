@@ -6,4 +6,4 @@
 ----|-----
 | Idea(concept) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Idea(concept))|
 | Function(Task) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Function(task))|
-| Hints(Reference) |[Click ](https://)|
+| Hints(Reference) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Hints(reference))|
