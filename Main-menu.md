@@ -1,18 +1,10 @@
 ***Welcome to Our the PROJECT wiki!***
 
-# Idea(concept)
 
 
-***
+|Type of topic| Click |
+----|-----
+| Idea(concept) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Idea(concept))|
+| Function(Task) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Function(task))|
+| Hints(Reference) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Hints(reference))|
 
-# Function(Task)
-
-
-***
-
-# Hints(Reference)
-
-
-***
-
-# Summary
