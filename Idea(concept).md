@@ -6,7 +6,7 @@
 
 
 
-![image](https://github.com/GhalaSami/PROJECT/commit/817daf4a4dfa1206581cb9e4ce08b71fe2bc4290)
+![Image](https://github.com/GhalaSami/PROJECT/commit/817daf4a4dfa1206581cb9e4ce08b71fe2bc4290)
 
 
 
