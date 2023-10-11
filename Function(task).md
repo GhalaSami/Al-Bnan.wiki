@@ -1,7 +1,7 @@
 # Description
 |Type of topic| Click |
 ----|-----
-| ALBNAN |[Click ](https://github.com/GhalaSami/PROJECT/wiki/ALBNAN)|
+| Translate|[Click ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
 | Function(Task) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Function(task))|
 | Hints(Reference) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Hints(reference))|
 
