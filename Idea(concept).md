@@ -1,4 +1,4 @@
-####  Description
+#  Description
 -------
 |Type of topic| Click |
 ----|-----
