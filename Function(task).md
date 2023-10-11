@@ -2,7 +2,7 @@
 |Type of topic| Click |
 ----|-----
 | Translate|[Click ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
-| Function(Task) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Function(task))|
+| Upload |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Upload)|
 | Hints(Reference) |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Hints(reference))|
 
 # Summary
