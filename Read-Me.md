@@ -12,12 +12,21 @@
 
 
 # Detailed Overview
-**ALBNAN application allows you to:**
+******ALBNAN application allows you to:******
 
-* Translate videos
-
+* [**Translate videos** ]()
+* [**Upload video**]()
+* [**Watch video**]()
 
 # Example
+
+***
+
+**It have additional features such as:**
+
+* **Search**
+* **Show**
+* **Save**
 
 
 
@@ -26,5 +35,6 @@
 
 
 
-here link to the contact !
-[Email us](mailto:443002429@st.uqu.edu.sa)
+***
+
+**If you have any questions!** **contact us here** [contact me](mailto:443002429@st.uqu.edu.sa)
