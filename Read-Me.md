@@ -1,12 +1,13 @@
-#  Description
+**Al-Banan is a computer-based application that translates videos into Arabic sign language. It helps deaf individuals understand media in real-time. The application allows the user to either paste the Uniform Resource Locator of the video or upload a video from its device.**
+
 -------
 ###  Menu
-|Page| Click |
+|**Page**| **Click** |
 ----|-----
-| ALBNAN |[Click ](https://github.com/GhalaSami/PROJECT/wiki/ALBNAN)|
-| Features |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Features)|
-| Source |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Source)|
-
+| **ALBNAN** |[**Click** ](https://github.com/GhalaSami/PROJECT/wiki/ALBNAN)|
+| **Features** |[**Click** ](https://github.com/GhalaSami/PROJECT/wiki/Features)|
+| **Source** |[**Click** ](https://github.com/GhalaSami/PROJECT/wiki/Source)|
+***
 # Summary
 
 # Detailed Overview
@@ -15,7 +16,7 @@
 
 
 
-![Image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7194.jpeg)
+![Image]()
 
 
 
