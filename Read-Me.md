@@ -14,6 +14,8 @@
 # Detailed Overview
 **ALBNAN application allows you to:**
 
+* Translate videos
+
 
 # Example
 
