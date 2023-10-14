@@ -29,9 +29,9 @@ Steps for Translation:
 4. **Review Translated Videos:**
    - Review the videos you have translated in the "Translated Videos" section.
 
-# Results
-
+# **Results**
+- You obtain a video translated into sign language.
 # Example
 
 
-[Dictionary page](https://github.com/GhalaSami/PROJECT/wiki/Dictionary)
+[**Dictionary page**](https://github.com/GhalaSami/PROJECT/wiki/Dictionary)
