@@ -16,16 +16,17 @@
 # Steps
 
 Steps for Translation:
-1.**Open the Banan Application:**
+
+1. **Open the Banan Application:**
    - Launch the Banan application on your device.
 
-2.**Press the "Start" icon to access the application's features menu.:**
+2. **Press the "Start" icon to access the application's features menu.:**
 
 
-3.**Upload the Video:**
+3. **Upload the Video:**
    - Upload the video you want to translate. Click here to see the steps for uploading the video.
 
-4.**Review Translated Videos:**
+4. **Review Translated Videos:**
    - Review the videos you have translated in the "Translated Videos" section.
 
 # Results
