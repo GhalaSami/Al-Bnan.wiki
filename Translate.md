@@ -1,7 +1,7 @@
-# Summary
+##  Summary
 **In the translation process, we have several stages to convert audio into a visual sign language video. It starts with text translation and goes through various steps until it reaches ArSL video translations.**
 
-# Prerequisites
+##  Prerequisites
 
 * Downloads the AL Banan Application.
 
@@ -13,7 +13,7 @@
 
 * Adheres to security and privacy standards: Maintains security and privacy standards.
 
-# Steps
+##  Steps
 
 Steps for Translation:
 
@@ -29,9 +29,18 @@ Steps for Translation:
 4. **Review Translated Videos:**
    - Review the videos you have translated in the "Translated Videos" section.
 
-# **Results**
+##  **Results**
 - You obtain a video translated into sign language.
-# Example
 
+##  Example
+<div align="left">
+   <a href="https://www.youtube.com/watch?v=LTDsgd0ytbE">
+    <img src="https://img.youtube.com/vi/LTDsgd0ytbE/0.jpg" style="width:100%;">
+     </a>
+ </div>
+
+
+
+***
 
 [**Dictionary page**](https://github.com/GhalaSami/PROJECT/wiki/Dictionary)
