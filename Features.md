@@ -1,18 +1,12 @@
-# Description
-|Type of topic| Click |
+
+
+Our application offers a group of services that help the deaf.
+You can view the services by clicking on them:
+
+| services | Click |
 ----|-----
-| Watch |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Watch)|
-| Translate|[Click ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
-| Upload |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Upload)|
+| **Watch Video** |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Watch)|
+| **Translate Video** |[Click ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
+| **Upload Video**|[Click ](https://github.com/GhalaSami/PROJECT/wiki/Upload)|
 
-
-# Summary
-
-# Prerequisites
-
-# Steps
-
-# Results
-
-# Example
 
