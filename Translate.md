@@ -20,7 +20,7 @@ Steps for Translation:
 1. **Open the Banan Application:**
    - Launch the Banan application on your device.
 
-2. **Press the "Start" icon to access the application's features menu.:**
+2. **Press the "Start" icon to access the application's features menu.**
 
 
 3. **Upload the Video:**
