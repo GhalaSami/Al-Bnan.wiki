@@ -24,7 +24,7 @@ Steps for Translation:
 
 
 3. **Upload the Video:**
-   - Upload the video you want to translate. [**Click here** ]() to see the steps for uploading the video.
+   - Upload the video you want to translate. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Upload) to see the steps for uploading the video.
 
 4. **Review Translated Videos:**
    - Review the videos you have translated in the "Translated Videos" section.
