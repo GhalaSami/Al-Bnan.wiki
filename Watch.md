@@ -1,6 +1,6 @@
 
 # Summary
-This feature allows you to download videos in various formats, then either view or save them on your device.
+***This feature allows you to download videos in various formats, then either view or save them on your device.***
 
 # Prerequisites
 
