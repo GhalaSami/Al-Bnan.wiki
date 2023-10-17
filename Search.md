@@ -10,8 +10,10 @@
 Steps for Searching:
 
 1. **Take the text to be translated:**
+
    - Check the content of the text.
    - Divide the text into these parts to facilitate searching in the dictionary
+
 * Word file
 * Verb file
 * Compound word
@@ -19,19 +21,44 @@ Steps for Searching:
 
 
 2. **Word file**
-   -If the text is word send it to word file  
+
+   -If the text is a word send it to word file  
    -First Search the word in the word file  
    -If the text is exist in the dictionary 
-1. Send sign Id
-2. Represent sign Id
+
+   1.  Send  the sign Id to the Avatar
+   2.  The Avatar will Represent  the sign Id
+- if the text is not exist in the dictionary, follow this steps:
+
+  1. split word to letter
+  2. Search in letter file 
+  3. Send  the sign Id to the Avatar
+  4. The Avatar will Represent  the sign Id
+  5. If the letters are not finished, search again in letter file 
+  6. when the letters run out, get out 
+
+3. **Verb file**
+
+   - If the text is a verb send it to verb file 
+   - Check if the text is in the dictionary. If it is:
+
+     1.  Send  the sign Id to the Avatar
+     2.  The Avatar will Represent  the sign Id
+    - if the text is not exist in the dictionary, follow this steps:
+
+     1. split verb to letter
+     2. Search in letter file 
+     3. Send  the sign Id to the Avatar
+     4. The Avatar will Represent the sign Id
+     5. If the letters are not finished, search again in letter file 
+     6. when the letters run out, get out 
 
 
-
-3. **Upload the Video:**
-   - Upload the video you want to translate. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Upload) to see the steps for uploading the video.
-
-4. **Review Translated Videos:**
-   - Review the videos you have translated in the "Translated Videos" section.
+4. **Compound word**
+   - If the text is a compound file send it to verb file 
+   - Search in compound word file 
+   - Send the sign id to the Avatar 
+The Avatar will represent sign id
 
 ##  **Results**
 - You obtain a video translated into sign language.
