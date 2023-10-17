@@ -23,7 +23,7 @@ Maintains security and privacy standards.
 
 4. The translator then translates the voice directly into ArSL simultaneously the 3D avatar begins to translate the video into ArSL.
 
-5. The program checks for more voices to translate. If more voice is found, it goes (back /returns)to Step 2 (the program listens to the video).
+5. The program checks for more voices to translate. If more voice is found, it goes back to Step 2 (the program listens to the video).
 
 6. If no additional voice is discovered, the translation process comes to an end.
 
