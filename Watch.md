@@ -27,6 +27,7 @@ Maintains security and privacy standards.
 
 6. If no additional voice is discovered, the translation process comes to an end.
 
+You can see how the steps work from the inside by clicking here.
 
 # Results
 
