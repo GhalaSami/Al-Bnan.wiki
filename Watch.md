@@ -3,6 +3,13 @@
 
 # Prerequisites
 
+* Downloads the AL Banan Application.
+* Uses a smart device: Smartphone or tablet.
+* Has an internet connection: A good connection for data downloading.
+* Supports the used sign language: Ensures compatibility with the sign language.
+* Adheres to security and privacy standards:
+Maintains security and privacy standards.
+
 # Steps
 
 # Results
