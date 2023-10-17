@@ -7,11 +7,26 @@
 * Downloads the AL Banan Application.
 * Uses a smart device: Smartphone or tablet.
 * Has an internet connection: A good connection for data downloading.
-* Supports the used sign language: Ensures compatibility with the sign language.
+* Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 * Adheres to security and privacy standards:
 Maintains security and privacy standards.
 
 # Steps
+
+1. Upload a video or use an online video.
+* If you choose an online video, paste the video's URL, and the program displays the video.
+* If you choose to upload the video, add your video, and the program will start to display it.
+
+2. The program listens to the video.
+
+3. The program sends the streaming voice it hears directly for translation.
+
+4. The translator then translates the voice directly into ArSL simultaneously.
+
+5. The program checks for more voices to translate. If more voice is found, it goes (back /returns)to Step 2 (the program listens to the video).
+
+6. If no additional voice is discovered, the translation process comes to an end.
+
 
 # Results
 
