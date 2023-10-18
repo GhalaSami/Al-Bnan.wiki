@@ -20,3 +20,9 @@ To save the list of translated videos, follow these steps:
 * You will get the translated video in your device's files or on the list of translated videos in the application.
 
 # Example
+For example, you can click on the translation recording icon shown below For example, you can click on the translation recording icon shown below
+
+
+When you click on this list of recorded videos When you click on this list of recorded videos
+
+This interface will appear to you
