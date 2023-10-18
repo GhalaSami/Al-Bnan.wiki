@@ -16,7 +16,7 @@ https://github.com/GhalaSami/PROJECT/wiki/For-more-details
 | [**About Al-banan**](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)  |1|
 | [**Features**](https://github.com/GhalaSami/PROJECT/wiki/Features)  |2|
 | [**How the processes work**](https://github.com/GhalaSami/PROJECT/wiki/How-the-processes-work)  |3|
-| [**For more details**](https://github.com/GhalaSami/PROJECT/wiki/For-more-details)  |3|
+| [**For more details**](https://github.com/GhalaSami/PROJECT/wiki/For-more-details)  |4|
 
 * [**Read Me**](https://github.com/GhalaSami/PROJECT/wiki/Read-Me)
 * [**Task**](https://github.com/GhalaSami/PROJECT/wiki/Task)
