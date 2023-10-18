@@ -3,9 +3,7 @@
 
 ##  Prerequisites
 
-* Please ensure that you provide the video link or clip for the translation process to be carried out.
-
-* Uses a smart device: Smartphone or tablet.
+* Please ensure that you provide the online video or Upload a video for the translation process to be carried out.
 
 ##  Steps
 
