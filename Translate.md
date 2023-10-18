@@ -13,7 +13,8 @@
    - The process of translation into a three dimensional avatar begins. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Search)
 
 2. **The video appears on the screen.**
-   - To learn how to watch the video and save it [**Click here** ]().
+   - To learn how to watch the video[**Click here** ]().
+   - if you want to save it video[**Click here** ]().
 
 ##  **Results**
 - You obtain a video translated into sign language.
