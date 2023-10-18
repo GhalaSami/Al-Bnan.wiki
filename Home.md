@@ -9,8 +9,9 @@
 ***
 
 **You can find more details**
-https://github.com/GhalaSami/PROJECT/wiki/For-more-details
+
 ***
+
 | Page  | Number of page |
 | ------------- | ------------- |
 | [**About Al-banan**](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)  |1|
