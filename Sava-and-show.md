@@ -5,7 +5,7 @@
 
 # Steps
 
-*To save the list of translated videos, follow these steps:*
+To save the list of translated videos, follow these steps:
 
 1. Begin by clicking on the translation recording icon to initiate the recording of the translated clip, visually represented by the sign language avatar.
 
