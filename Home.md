@@ -11,7 +11,7 @@
 **You can find more details**
 
 * [**Home**](https://github.com/GhalaSami/PROJECT/wiki)
-* [**Al-banan**](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)
+* [**About Al-banan**](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)
 ***
 
 * [**Read Me**](https://github.com/GhalaSami/PROJECT/wiki/Read-Me)
