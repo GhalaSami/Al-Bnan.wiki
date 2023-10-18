@@ -1,6 +1,10 @@
 # AL-BANAN
 **WELCOME TO AL-BANAN**
 
+<p align="center">
+  <img src="https://github.com/GhalaSami/PROJECT/blob/main/12A4D3B5-E417-4BA8-AD8B-366D77225DED.gif" alt="Your Image Description">
+</p>
+
 **This application serves the Arab deaf people. It is called "AlBanan" and translates Arabic video content to sign language using an animated three-dimensional avatar in real-time.**
 
 ***
