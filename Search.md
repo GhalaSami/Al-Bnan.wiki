@@ -3,7 +3,7 @@
 
 ##  Prerequisites
 
-*You must have a dictionary file that supports the Arabic language to facilitate text searching*
+ **You must have a dictionary file that supports the Arabic language to facilitate text searching**
 
 ##  Steps
 **Steps for Searching:**
