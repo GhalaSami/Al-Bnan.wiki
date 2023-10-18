@@ -24,4 +24,4 @@
 **If you want to see how these processes happen,** [click here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F) **for step-by-step instructions.** 
 # Results
 **The video you want to watch appears on the interface.**
-# Exampl
+# Example
