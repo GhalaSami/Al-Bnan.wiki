@@ -10,8 +10,8 @@
  Steps for Translation:
 
 1. **Click the "start translation" button:**    
-   - The process of translation into a three dimensional avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.
- 
+   - The process of translation into a three dimensional avatar begins. [**Click here** ]()
+
 2. **The video appears on the screen.**
    - To learn how to watch the video and save it [**Click here** ]().
 
@@ -19,8 +19,3 @@
 - You obtain a video translated into sign language.
 
 ##  Example
-<div align="left">
-   <a href="https://www.youtube.com/watch?v=LTDsgd0ytbE">
-    <img src="https://img.youtube.com/vi/LTDsgd0ytbE/0.jpg" style="width:100%;">
-     </a>
- </div>
