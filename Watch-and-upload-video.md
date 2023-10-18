@@ -19,7 +19,8 @@ Maintains security and privacy standards.
     * If you choose to watch video online, paste the video URL inside the interface.
     * If you choose to upload the video, add your video inside the interface.
 
-3. **Click on the "start translation" button.**
+3. **The video is ready to start the translation process.**
+    * To learn how to start translating a video, click here
 
 
 If you wish to understand the processes that take place, [clicking here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F) to learn how to execute these processes step by step.
