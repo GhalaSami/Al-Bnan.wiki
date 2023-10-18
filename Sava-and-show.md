@@ -22,9 +22,9 @@ To save the list of translated videos, follow these steps:
 # Example
 For example, you can click on the translation recording icon shown below For example, you can click on the translation recording icon shown below
 
+>![image](https://github.com/GhalaSami/PROJECT/blob/main/photo_2023-10-19_00-27-29.jpg)
 
-When you click on this list of recorded videos When you click on this list of recorded videos
-
+>When you click on this list of recorded videos When you click on this list of recorded videos
 
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/photo_2023-10-19_00-27-35.jpg)
 >This interface will appear to you
