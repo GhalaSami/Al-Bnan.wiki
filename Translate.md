@@ -7,7 +7,7 @@
 
 ##  Steps
 
-<code style="color:lightskyblue"> Steps for Translation: </code> Steps for Translation:
+ Steps for Translation:
 
 1. **Click the "start translation" button:**    
    - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.    
