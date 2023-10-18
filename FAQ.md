@@ -5,5 +5,17 @@
  - 
  - 
 
-### How the ?
+### How to save the translation ?
+ -
+ -
+### What is the translation language?
+ -
+ -
+### How to upload video ?
+ -
+ - 
+
+### How to watch video?
+ - 
+ - 
 
