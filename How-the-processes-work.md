@@ -1,11 +1,31 @@
-##  Summary
-**This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language**
+###  **How does the program handle the videos for translation:**
 
-##  Prerequisites
+***
+###  **Steps:**
+
+1. The user uploads a video or uses an online video.
+
+2. The program listens to the video.
+
+3. The program sends the streaming voice it hears directly for translation.
+
+4. The translator then translates the voice directly into ArSL simultaneously the 3D avatar begins to translate the video into ArSL.
+
+5. The program checks for more voices to translate. If more voice is found, it goes back to Step 2 (the program listens to the video).
+
+6. If no additional voice is discovered, the translation process comes to an end.
+
+
+***
+
+
+###   **Search**
+
+**This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language**
 
  **You must have a dictionary file that supports the Arabic language to facilitate text searching**
 
-##  Steps
+###   **Steps**
 **Steps for Searching:**
 
 ***
@@ -15,11 +35,11 @@
    - Check the content of the text.
    - Divide the text into these parts to facilitate searching in the dictionary
 
-* Word file
-* Verb file
-* Compound word
-* Digit file
-* Letter file
+* **Word file**
+* **Verb file**
+* **Compound word**
+* **Digit file**
+* **Letter file**
 
 ***
 
@@ -40,11 +60,13 @@
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step. 
 
-4- Process Text Found in Dictionary:
+4- **Process Text Found in Dictionary:**
 
 * Send Sign ID to Avatar:
+
      * Send the identified sign ID for each word to the Avatar.
 * Avatar Represents the Sign ID:
+
      * The Avatar takes the received sign ID and represents it in a meaningful way. 
 
 **If is not exists in the dictionary, follow the steps below**
@@ -66,7 +88,7 @@
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- Finish Process:
+6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -77,7 +99,7 @@
 
 3. **Verb file**
 
-1- **Check if Text is a Valid Verb :**
+1- **Check if Text is a Valid Verb:**
 
 * Verify if the input text is a valid Verb .
 * If it is a valid Verb , proceed to the next step.
@@ -118,7 +140,7 @@
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- Finish Process:
+6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -166,7 +188,7 @@
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step.
 
- 4- Process Text Found in Dictionary:
+ 4- **Process Text Found in Dictionary:**
 
 * Send Sign ID to Avatar:
 
@@ -198,7 +220,7 @@
 
     * If there are more digits to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- Finish Process:
+6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -209,7 +231,7 @@
 ***
 6. **Letter file**
 
-1- ** Check if Text is a Valid Letter:**
+1- **Check if Text is a Valid Letter:**
 
 * Verify if the input text is a valid letter.
 * If it is a valid letter, proceed to the next step.
