@@ -1,5 +1,4 @@
 # AL-BANAN
-**WELCOME TO AL-BANAN**
 
 <p align="center">
   <img src="https://github.com/GhalaSami/PROJECT/blob/main/12A4D3B5-E417-4BA8-AD8B-366D77225DED.gif" alt="Your Image Description">
