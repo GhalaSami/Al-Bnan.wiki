@@ -1,6 +1,6 @@
 
 # Summary
-**This feature allows you to download videos in various formats, then either view or save them on your device.**
+**This service shows you instructions that enable you to use two different video formats to place in the program: Watch video online and upload video.**
 
 # Prerequisites
 
@@ -8,8 +8,6 @@
 * Uses a smart device: Smartphone or tablet.
 * Has an internet connection: A good connection for data downloading.
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
-* Adheres to security and privacy standards:
-Maintains security and privacy standards.
 
 # Steps
 1. **Click on the "Start" icon.**
@@ -23,7 +21,7 @@ Maintains security and privacy standards.
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
 
-If you want to see how these processes happen, [click here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F) for step-by-step instructions. 
+**If you want to see how these processes happen,** [click here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F) **for step-by-step instructions.** 
 # Results
 
 # Exampl
