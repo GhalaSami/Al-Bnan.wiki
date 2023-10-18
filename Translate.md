@@ -12,8 +12,8 @@ Steps for Translation:
 1. **Press the "start translation" button:**    
    - The process of translation into a 3D format begins. [**Click here** ]() To learn how the translation process works.    
  
-2. **Upload the Video:**
-   -gg
+2. ** The video appears on the screen.**
+   - To learn how to watch the video and save it [**Click here** ]().
 
 ##  **Results**
 - You obtain a video translated into sign language.
