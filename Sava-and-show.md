@@ -25,4 +25,7 @@ For example, you can click on the translation recording icon shown below For exa
 
 When you click on this list of recorded videos When you click on this list of recorded videos
 
+limage|htfps://github.com/JordanStanchev/Getting-Started-as-User-Assistance-
+Developer/blob/master/rufous-5111260_640.JPg)
+
 This interface will appear to you
