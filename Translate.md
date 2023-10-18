@@ -10,9 +10,9 @@
 Steps for Translation:
 
 1. **Press the "start translation" button:**    
-   - The process of translation into a 3D format begins. [**Click here** ]() To learn how the translation process works.    
+   - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how the translation process works.    
  
-2. ** The video appears on the screen.**
+2. **The video appears on the screen.**
    - To learn how to watch the video and save it [**Click here** ]().
 
 ##  **Results**
