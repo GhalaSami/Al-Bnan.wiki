@@ -14,7 +14,7 @@
 
 2. **The video appears on the screen.**
    - To learn how to watch the video[**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Show).
-   - if you want to save it video[**Click here** ]().
+   - if you want to save it video[**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Save).
 
 ##  **Results**
 - You obtain a video translated into sign language.
