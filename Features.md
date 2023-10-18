@@ -1,6 +1,7 @@
 
 
-Our application offers a group of services that help the deaf.
+Our application offers a group of services that help the deaf and hearing-impaired.
+
 You can view the services by clicking on them:
 
 | services | Click |
