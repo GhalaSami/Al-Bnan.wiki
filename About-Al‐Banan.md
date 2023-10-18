@@ -6,7 +6,7 @@
 # Detailed Overview
 ******ALBNAN application allows you to:******
 
-* [**Translate videos** ]()
+* [**Translate videos** ](https://github.com/GhalaSami/PROJECT/wiki/Translate)
 * [**Upload video**]()
 * [**Watch video**]()
 
