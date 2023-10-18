@@ -10,8 +10,7 @@
 Steps for Translation:
 
 1. **Press the "start translation" button.**    
-   - The process of translation into a 3D format begins.  
-   - To learn how the translation process works. [**Click here** ]()    
+   - The process of translation into a 3D format begins. [**Click here** ]() To learn how the translation process works.    
  
 2. **Upload the Video:**
    - Upload the video you want to translate. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Upload) to see the steps for uploading the video.
