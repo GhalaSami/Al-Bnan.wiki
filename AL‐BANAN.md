@@ -6,6 +6,6 @@
 
 **You can find more details**
 
-* [**Read Me**](https://github.com/GhalaSami/PROJECT/wiki/Read-Me)
-* [**Task**](https://github.com/GhalaSami/PROJECT/wiki/Task)
-* [**Reference**](https://github.com/GhalaSami/PROJECT/wiki/Reference)
+**[**Read Me**](https://github.com/GhalaSami/PROJECT/wiki/Read-Me)
+**[**Task**](https://github.com/GhalaSami/PROJECT/wiki/Task)
+**[**Reference**](https://github.com/GhalaSami/PROJECT/wiki/Reference)
