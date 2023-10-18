@@ -10,7 +10,7 @@
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 
 # Steps
-1. **Click on the "Start" icon.**
+1. **Click on the "Start" button.**
     * To access the application's features menu.
 
 2. **Choose either the 'watch video' interface or the 'upload video' interface.**
