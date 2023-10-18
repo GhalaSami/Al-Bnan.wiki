@@ -3,7 +3,7 @@
 
 ##  Prerequisites
 
-* Downloads the AL Banan Application.
+* Please ensure that you provide the video link or clip for the translation process to be carried out.
 
 * Uses a smart device: Smartphone or tablet.
 
