@@ -10,9 +10,11 @@
  Steps for Translation:
 
 1. **Click the "start translation" button:**    
-   - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.    
+   - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.
+
+2. **    
  
-2. **The video appears on the screen.**
+3. **The video appears on the screen.**
    - To learn how to watch the video and save it [**Click here** ]().
 
 ##  **Results**
