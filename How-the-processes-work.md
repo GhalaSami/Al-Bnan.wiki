@@ -1,6 +1,5 @@
-###  **How does the program handle the videos for translation:**
+>###  **How does the program handle the videos for translation:**
 
-***
 ###  **Steps:**
 
 1. The user uploads a video or uses an online video.
@@ -15,11 +14,16 @@
 
 6. If no additional voice is discovered, the translation process comes to an end.
 
+***
+>### **Translate Voice to ArSL**
+
+
+
 
 ***
 
 
-###   **Search**
+>###   **Search**
 
 **This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language**
 
