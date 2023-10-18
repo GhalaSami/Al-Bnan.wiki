@@ -10,7 +10,7 @@
  Steps for Translation:
 
 1. **Click the "start translation" button:**    
-   - The process of translation into a three dimensional avatar begins. [**Click here** ]()
+   - The process of translation into a three dimensional avatar begins. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Search)
 
 2. **The video appears on the screen.**
    - To learn how to watch the video and save it [**Click here** ]().
