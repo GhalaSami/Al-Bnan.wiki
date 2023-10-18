@@ -27,11 +27,8 @@ Maintains security and privacy standards.
 
 6. If no additional voice is discovered, the translation process comes to an end.
 
-You can see how the steps work from the inside by clicking here.
+You can see how the steps work from the inside by [clicking here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F).
 
 # Results
 
 # Example
-
-
-[Dictionary page](https://github.com/GhalaSami/PROJECT/wiki/Dictionary)
