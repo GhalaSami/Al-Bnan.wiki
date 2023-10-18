@@ -12,7 +12,7 @@
 Maintains security and privacy standards.
 
 # Steps
-1. **Press the "Start" icon.**
+1. **Click on the "Start" icon.**
     * To access the application's features menu.
 
 2. **Choose either the 'watch video' interface or the 'upload video' interface.**
