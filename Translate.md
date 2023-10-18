@@ -10,7 +10,7 @@
 Steps for Translation:
 
 1. **Press the "start translation" button:**    
-   - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how the translation process works.    
+   - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.    
  
 2. **The video appears on the screen.**
    - To learn how to watch the video and save it [**Click here** ]().
@@ -24,9 +24,3 @@ Steps for Translation:
     <img src="https://img.youtube.com/vi/LTDsgd0ytbE/0.jpg" style="width:100%;">
      </a>
  </div>
-
-
-
-***
-
-[**Dictionary page**](https://github.com/GhalaSami/PROJECT/wiki/Dictionary)
