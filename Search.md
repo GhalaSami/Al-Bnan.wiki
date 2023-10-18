@@ -24,16 +24,24 @@
 ***
 
 2. **Word file**
+
 1- **Check if Text is a Valid Word:**
+
 * Verify if the input text is a valid word.
 * If it is a valid word, proceed to the next step. 
+
 2- **Search Text in Word File:**
+
 * Look for the word in a specified word file
+
 3- **Check Dictionary for Existence:**
+
 * If the word is found in the word file:
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step. 
+
 4- Process Text Found in Dictionary:
+
 * Send Sign ID to Avatar:
      * Send the identified sign ID for each word to the Avatar.
 * Avatar Represents the Sign ID:
@@ -42,17 +50,24 @@
 **If is not exists in the dictionary, follow the steps below**
 
 5- **Process Text Not Found in Dictionary:**
+
 * Split Word to Letters:
      * Break the word into individual letters.
+
 * Search in Letter File:
      * Look for each letter in a specified letter file.
+
 * Send Sign ID to Avatar:
      * Send the identified sign ID for each letter to the Avatar.
+
 * Avatar Represents the Sign ID:
      * The Avatar takes the received sign ID and represents it in a meaningful way.
+
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
-Finish Process:
+
+6- Finish Process:
+
 * When all letters have been processed, exit the loop.
 
 * **Else Condition** (if the text is not found in the word file):
@@ -61,24 +76,37 @@ Finish Process:
 ***
 
 3. **Verb file**
-1- **Check if Text is a Valid Word:**
+
+1- **Check if Text is a Valid Verb :**
+
 * Verify if the input text is a valid Verb .
 * If it is a valid Verb , proceed to the next step.
+
 2- **Search Text in Verb File:**
+
 * Look for the Verb in a specified Verb file
+
 3- **Check Dictionary for Existence:**
+
 * If the Verb is found in the Verb file:
+
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step.
+
 4- **Process Text Found in Dictionary:**
+
 * Send Sign ID to Avatar:
+
      * Send the identified sign ID for each Verb to the Avatar.
+
 * Avatar Represents the Sign ID:
+
      * The Avatar takes the received sign ID and represents it in a meaningful way. 
 
 **If is not exists in the dictionary, follow the steps below.**
 
 5- **Process Text Not Found in Dictionary:**
+
 * Split Verb to Letters:
      * Break the word into individual letters.
 * Search in Letter File:
@@ -89,7 +117,9 @@ Finish Process:
      * The Avatar takes the received sign ID and represents it in a meaningful way.
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
-Finish Process:
+
+6- Finish Process:
+
 * When all letters have been processed, exit the loop.
 
 * **Else Condition** (if the text is not found in the Verb file):
@@ -98,43 +128,80 @@ Finish Process:
 ***
 
 4. **Compound Word file**
+
 1- **Check if Text is a Valid Compound Word:**
+
 * Verify if the input text is a valid Compound Word.
 * If it is a valid Compound Word, proceed to the next step.
+
 2- **Search Text in Compound Word File:**
+
 * Look for the Compound Word in a specified Compound Word file.
+
 * Send Sign ID to Avatar:
      * Send the identified sign ID for each Compound Word to the Avatar.
+
 * Avatar Represents the Sign ID:
-     * The Avatar takes the received sign ID and represents it in a meaningful way.
+* The Avatar takes the received sign ID and represents it in a meaningful way.
+
 * **Else Condition** (if the text is not found in the Compound word file):
     * Go search in the digit file.
 ***
 
 5. **Digit file**
+
 1- **Check if Text is a Valid Digit :**
+
 * Verify if the input text is a valid Digit .
-* If it is a valid word, proceed to the next step. 
+* If it is a valid word, proceed to the next step.
+ 
 2- **Search Text in Digit File:**
+
 * Look for the Digit in a specified word file
+
 3- **Check Dictionary for Existence:**
+
 * If the Digit is found in the Digit file:
+
      * Verify if it exists in the dictionary.
-     * If it does, proceed to the next step. 
-5- Process Text Not Found in Dictionary:
+     * If it does, proceed to the next step.
+
+ 4- Process Text Found in Dictionary:
+
+* Send Sign ID to Avatar:
+
+     * Send the identified sign ID for each digit to the Avatar.
+
+* Avatar Represents the Sign ID:
+
+     * The Avatar takes the received sign ID and represents it in a meaningful way. 
+
+**If is not exists in the dictionary, follow the steps below**
+
+5- **Process Text Not Found in Dictionary:**
 
 * Split Digit to Letters:
-     * Break the Digit into individual Digits.
+
+     * Break the digits into individual digit.
 * Search in Digit File:
-     * Look for each Digit in a specified Digit file.
+
+     * Look for each digits in a specified digit file.
+
 * Send Sign ID to Avatar:
-     * Send the identified sign ID for each Digit to the Avatar.
+
+     * Send the identified sign ID for each digits to the Avatar.
 * Avatar Represents the Sign ID:
+
      * The Avatar takes the received sign ID and represents it in a meaningful way.
+
 * Continue Searching if Digit Remain:
-    * If there are more Digits to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
-Finish Process:
+
+    * If there are more digits to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
+
+6- Finish Process:
+
 * When all letters have been processed, exit the loop.
+
 
 * **Else Condition **(if the text is not found in the Digit file):
     * Go search in the letter file.
@@ -142,14 +209,21 @@ Finish Process:
 ***
 6. **Letter file**
 
-1-** Check if Text is a Valid Letter:**
-* Verify if the input text is a valid Letter.
-* If it is a valid Letter, proceed to the next step.
+1- ** Check if Text is a Valid Letter:**
+
+* Verify if the input text is a valid letter.
+* If it is a valid letter, proceed to the next step.
+
 2- **Search Text in Letter File:**
-* Look for the Letter in a specified Letter.
+
+* Look for the letter in a specified Letter file.
+
 * Send Sign ID to Avatar:
+
      * Send the identified sign ID for the letter to the Avatar.
+
 * Avatar Represents the Sign ID:
+
      * The Avatar takes the received sign ID and represents it in a meaningful way.
 
 
