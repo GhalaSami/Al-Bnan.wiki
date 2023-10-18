@@ -9,7 +9,7 @@
 
 Steps for Translation:
 
-1. **Press the "start translation" button:**    
+1. **Click the "start translation" button:**    
    - The process of translation into a 3D Avatar begins. [**Click here** ]() To learn how to use Dictionary for the translation process.    
  
 2. **The video appears on the screen.**
