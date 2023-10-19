@@ -8,7 +8,7 @@
 |**Sign Language**| Visual communication through manual movements. |
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
-|**Computer based application**| is software designed to run on a computer and perform specific tasks or functions.|
+|**PC-based**| is software designed to run on a computer and perform specific tasks or functions.|
 
 
 
