@@ -3,7 +3,6 @@
 **This service shows you instructions that enable you to use two different video formats to place in the program: Watch video online and upload video.**
 
 # Prerequisites
-
 * Downloads the AL Banan Application.
 * Uses a smart device: Smartphone or tablet.
 * Has an internet connection: A good connection for data downloading.
@@ -30,10 +29,9 @@
 
 # Example
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7854.jpeg)
->
 >These steps provide an example to help you choose the video and upload it to watch.
 
+***
 
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7853.jpeg)
->
 >These steps include an example that shows you how to put the video link on the screen to watch it.
