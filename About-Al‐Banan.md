@@ -1,5 +1,5 @@
 ### Summary
-**Al-Banan is a computer-based application that translates videos into Arabic sign language. It helps deaf and hearing-impaired individuals understand media in real-time.**
+**Al-Banan is a PC-based application that translates videos into Arabic sign language. It helps deaf and hearing-impaired individuals understand content in real-time.**
 
 -------
 
