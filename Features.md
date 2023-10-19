@@ -4,8 +4,11 @@
 **Click the service to access it:**
 
 * [**How to watch Video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
-* [**How translate Video.**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
+* [**How to translate Video.**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
 * [**How to upload Video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+* [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)
+* [**How to show a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)
+
 
 
 ***
