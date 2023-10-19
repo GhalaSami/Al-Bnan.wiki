@@ -1,11 +1,11 @@
-# Summary
-**From this step, you can choose the translated clip, then display it and watch it
-Pre:You must have one or several previous videos that you have previously translated.**
+### **Summary**
+From this step, you can choose the translated clip, then display it and watch it
 
-# Prerequisites
+###  **Prerequisites**
 
+**You must have one or several previous videos that you have previously translated.**
 
-# Steps
+###  **Steps**
 
 To save the list of translated videos, follow these steps:
 
@@ -13,7 +13,7 @@ To save the list of translated videos, follow these steps:
 
 2. Select transleted video  you want to play.
 
-# Results
+###  **Results**
 
 
-# Example
+###  **Example**
