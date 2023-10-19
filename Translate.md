@@ -21,7 +21,6 @@ To Translation the videos, follow these steps:
 ##  Example
 
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/IMG_2083.gif)
->
 >These are the steps that should be followed for the translation process
 
 
