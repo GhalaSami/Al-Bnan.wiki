@@ -23,3 +23,9 @@ To Translation the videos, follow these steps:
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/IMG_2083.gif)
 >
 >These are the steps that should be followed for the translation process
+
+
+
+
+***
+:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Features)**
