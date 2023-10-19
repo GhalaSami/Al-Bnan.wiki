@@ -21,4 +21,4 @@ To save the list of translated videos, follow these steps:
 
 
 ***
-:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)**        
+:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Features)**        
