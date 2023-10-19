@@ -8,10 +8,10 @@
 ##  Steps
 To Translation the videos, follow these steps:
 
-1. **Click the "start translation" button:**    
+1. Click the "start translation" button:    
    - The process of translation into a three dimensional avatar begins. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Search)
 
-2. **The video appears on the screen.**
+2. The video appears on the screen.
    - To learn how to watch the video. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Show)
    - if you want to save it video. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Save)
 
