@@ -1,1 +1,1 @@
-* [Contact us](mailto:albanandoc@gmail.com)
+* **[Contact us](mailto:albanandoc@gmail.com)**
