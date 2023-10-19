@@ -31,7 +31,7 @@ This service shows you instructions that enable you to use two different video f
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2092.jpeg"  width="300" height="500">.                                                                                                                               
 > **These steps provide an example to help you choose the video and upload it to watch.**
 
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/910bdb12-8551-49c7-9fc0-4bedd51a903d.jpeg"  width="300" height="500">. 
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/910bdb12-8551-49c7-9fc0-4bedd51a903d.jpeg"  width="300" height="500">.                                                                    
 > **These steps include an example that shows you how to put the video link on the screen to watch it.**
 
 
