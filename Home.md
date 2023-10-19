@@ -8,7 +8,7 @@
 
 ***
 
-**You can find more details**
+**You can find more details in our contents**
 
 ***
 
