@@ -21,5 +21,6 @@ To save the list of translated videos, follow these steps:
 
 ###  **Example**
 >Through these steps you can save and download translated sign language video
->
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/2416fca3-71dd-4856-af00-ba11a6210ecc.jpeg)
+>
+>Through these steps you can save and download translated sign language video
