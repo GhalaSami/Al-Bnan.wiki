@@ -31,12 +31,3 @@
 
 
 
-
-
-
-***
-
-**If you have any questions!** **contact us here** [contact me](mailto:443002429@st.uqu.edu.sa)
-
-***
-:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki)**
