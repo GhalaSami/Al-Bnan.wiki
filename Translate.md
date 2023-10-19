@@ -19,6 +19,6 @@ To Translation the videos, follow these steps:
 - You obtain a video translated into sign language.
 
 ##  Example
->These are the steps that should be followed for the translation process:
+>These are the steps that should be followed for the translation process
 >
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/IMG_2083.gif)
