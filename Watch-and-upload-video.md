@@ -19,13 +19,12 @@
 3. **Click the watch button.**
     * To display the video on the screen.
     * The video is ready for translation. [Click here](https://github.com/GhalaSami/PROJECT/wiki/Translate). to learn how to begin.
-3. **The video is ready to start the translation process.**
+- **The video is ready to start the translation process.**
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
 
-**If you want to see how these processes happen,** [click here](https://github.com/GhalaSami/PROJECT/wiki/How-does-the-video-receiving-process-work%3F) **for step-by-step instructions.** 
 # Results
-***The video you want to watch appears on the interface.**
+- **The video you want to watch appears on the interface.**
 
 # Example
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7854.jpeg)
