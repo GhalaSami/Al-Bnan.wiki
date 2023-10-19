@@ -19,8 +19,7 @@
 
 3. **Click the watch button.**
     * To display the video on the screen.
-    * The video is ready to start the translation process. 
-To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
+    * The video is ready for translation. [Click here](https://github.com/GhalaSami/PROJECT/wiki/Translate). to learn how to begin.
 3. **The video is ready to start the translation process.**
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
