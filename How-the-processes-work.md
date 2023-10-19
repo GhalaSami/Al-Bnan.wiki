@@ -32,7 +32,7 @@
 
 ###   **Search**
 
-**This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language**
+This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language.
 
  **You must have a dictionary file that supports the Arabic language to facilitate text searching**
 
