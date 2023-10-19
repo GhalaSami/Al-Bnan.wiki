@@ -24,4 +24,4 @@ To save the list of translated videos, follow these steps:
 >Through these steps you can save and download translated sign language video
 
 ***
-:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/About-Al%E2%80%90Banan)**
+:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Features)**
