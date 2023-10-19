@@ -17,7 +17,7 @@ To save the list of translated videos, follow these steps:
 4. To access the list of translated videos, simply click on the translated videos icon.
 
 ###  **Results**
-* You will get the translated video in your device's files or on the list of translated videos in the application.
+- **You will get the translated video in your device's files or on the list of translated videos in the application.**
 
 ###  **Example**
 >![image](https://github.com/GhalaSami/PROJECT/blob/main/2416fca3-71dd-4856-af00-ba11a6210ecc.jpeg)
