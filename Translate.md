@@ -16,7 +16,7 @@ To Translation the videos, follow these steps:
    - if you want to save it video. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Save)
 
 ##  **Results**
-- You obtain a video translated into sign language.
+- **You obtain a video translated into sign language.**
 
 ##  Example
 
