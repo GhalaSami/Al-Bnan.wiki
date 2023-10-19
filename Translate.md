@@ -6,8 +6,7 @@
 * Please ensure that you provide the online video or Upload a video for the translation process to be carried out.
 
 ##  Steps
-
- Steps for Translation:
+To Translation the videos, follow these steps:
 
 1. **Click the "start translation" button:**    
    - The process of translation into a three dimensional avatar begins. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Search)
