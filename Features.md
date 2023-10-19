@@ -6,9 +6,9 @@
 
 | **services**| **Click** |
 ----|-----
-| **Watch Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)|
-| **Translate Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
-| **Upload Video**|[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)|
+| **How to watch Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)|
+| **How translate Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
+| **How to upload Video**|[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)|
 
 
 ***
