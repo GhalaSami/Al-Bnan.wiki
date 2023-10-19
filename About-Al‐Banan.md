@@ -7,11 +7,15 @@
 
 ******ALBNAN application allows you to:******
 
-* [**How to upload video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+* It provides a tool for uploading the desired video.
 
-* [**How to Watch video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+* It simplifies the selection of a direct video by entering the URL from any platform that offers videos.
 
-* [**How to translate videos**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
+* You can instantly watch the video translated into sign language.
+
+* It allows you to choose to save the video.
+
+* It allows you to review and watch the recorded
 
 ###  Example
 
