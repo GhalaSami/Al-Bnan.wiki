@@ -2,4 +2,4 @@
 
 * [**Glossary**](https://github.com/GhalaSami/PROJECT/wiki/Glossary)
 * [**FAQ**](https://github.com/GhalaSami/PROJECT/wiki/FAQ)
-* [**Glossary**](https://github.com/GhalaSami/PROJECT/wiki/Glossary)
+* [Contact us](mailto:S443002429@st.uqu.edu.sa)
