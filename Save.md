@@ -21,7 +21,7 @@ To save the list of translated videos, follow these steps:
 
 ###  **Example**
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2091.jpeg"  width="300" height="500">.                                                                                                                                                                                                                                                                                                                                                                                                                           
->Through these steps you can save and download translated sign language video
+> **Through these steps you can save and download translated sign language video**
 
 ***
 :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Features)**
