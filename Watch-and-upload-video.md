@@ -17,7 +17,10 @@
     * If you choose to watch video online, paste the video URL inside the interface.
     * If you choose to upload the video, click the video selection and add the video you want.
 
-3. **Click this button to display the video on the screen.**
+3. **Click the watch button.**
+    * To display the video on the screen.
+    * The video is ready to start the translation process. 
+To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 3. **The video is ready to start the translation process.**
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
