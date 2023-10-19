@@ -2,7 +2,7 @@
 **From this step, you can choose the translated clip, then display it and watch it.**
 
 ###  **Prerequisites**
-**You must have one or several previous videos that you have previously translated.**
+* You must have one or several previous videos that you have previously translated.
 
 ###  **Steps**
 To save the list of translated videos, follow these steps:
