@@ -16,7 +16,7 @@
 
 **It have additional features such as:**
 
-* [**Search**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
+* [**Search**](https://github.com/GhalaSami/PROJECT/wiki/How-the-processes-work)
 * [**Show**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
 * [**Save**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
 
