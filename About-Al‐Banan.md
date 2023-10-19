@@ -7,9 +7,11 @@
 
 ******ALBNAN application allows you to:******
 
-* [**Translate videos**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
-* [**Upload video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
-* [**Watch video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+* [**How to upload video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+
+* [**How to Watch video**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
+
+* [**How to translate videos**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
 
 ###  Example
 
