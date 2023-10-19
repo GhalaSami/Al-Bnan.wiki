@@ -16,7 +16,7 @@ To save the list of translated videos, follow these steps:
 
 ###  **Example**
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2090.jpeg"  width="300" height="400">.                                                                                                        
-> Here are the steps you can follow to you can choose the translated clip, then display it and watch it  
+> **Here are the steps you can follow to you can choose the translated clip, then display it and watch it** 
 
 
 
