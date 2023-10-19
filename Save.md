@@ -1,10 +1,10 @@
-# Summary
+###  **Summary**
 **The saving process enables you to download video clips in a list after they have gone through the process of translation into sign language, in addition to allowing you to record the video.**
 
-# Prerequisites
+###  **Prerequisites**
 * Make sure you have enough space on your device to download the clip translated into sign language.
 
-# Steps
+###  **Steps**
 
 To save the list of translated videos, follow these steps:
 
@@ -16,10 +16,10 @@ To save the list of translated videos, follow these steps:
 
 4. To access the list of translated videos, simply click on the translated videos icon.
 
-# Results
+###  **Results**
 * You will get the translated video in your device's files or on the list of translated videos in the application.
 
-# Example
+###  **Example**
 
 >For example, you can click on the translation recording icon shown below
 >
