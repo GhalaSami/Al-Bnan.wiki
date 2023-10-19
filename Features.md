@@ -1,7 +1,7 @@
 
 
 **Our application offers a group of services that help the deaf and hearing-impaired.**
-**You can view the services by clicking on them:**
+**Click the service to access it:**
 
 | **services**| **Click** |
 ----|-----
