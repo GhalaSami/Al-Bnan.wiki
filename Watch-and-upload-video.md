@@ -29,5 +29,6 @@
 **The video you want to watch appears on the interface.**
 # Example
 ![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7854.jpeg)
+**These steps provide an example to help you choose the video and upload it for watching.**
 
-![](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7853.jpeg)
+![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7853.jpeg)
