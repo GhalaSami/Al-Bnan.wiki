@@ -9,17 +9,17 @@
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 
 # Steps
-1. **Click on the "Start" button.**
+1. Click on the "Start" button.
     * To access the application's features menu.
 
-2. **Choose either the 'watch video' interface or the 'upload video' interface.**
+2. Choose either the 'watch video' interface or the 'upload video' interface.
     * If you choose to watch video online, paste the video URL inside the interface.
     * If you choose to upload the video, click the video selection and add the video you want.
 
-3. **Click the watch button.**
+3. Click the watch button.
     * To display the video on the screen.
    
-4. **The video is ready to start the translation process.**
+4. The video is ready to start the translation process.
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
 
