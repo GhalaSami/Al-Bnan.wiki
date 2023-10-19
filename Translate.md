@@ -19,3 +19,5 @@ To Translation the videos, follow these steps:
 - You obtain a video translated into sign language.
 
 ##  Example
+
+>![GIF](https://github.com/GhalaSami/PROJECT/blob/main/IMG_2083.gif)
