@@ -20,15 +20,6 @@ To save the list of translated videos, follow these steps:
 * You will get the translated video in your device's files or on the list of translated videos in the application.
 
 ###  **Example**
-
->For example, you can click on the translation recording icon shown below
+>Through these steps you can save and download translated sign language video
 >
->![image](https://github.com/GhalaSami/PROJECT/blob/main/photo_2023-10-19_00-27-13.jpg)
-
-
->![image](https://github.com/GhalaSami/PROJECT/blob/main/photo_2023-10-19_00-27-29.jpg).                                 
->When you click on this list of recorded videos When you click on this list of recorded videos
-
-
->![image](https://github.com/GhalaSami/PROJECT/blob/main/photo_2023-10-19_00-27-35.jpg)
->This interface will appear to you
+>![image](https://github.com/GhalaSami/PROJECT/blob/main/2416fca3-71dd-4856-af00-ba11a6210ecc.jpeg)
