@@ -4,7 +4,7 @@
 
 **You can view the services by clicking on them:**
 
-| **services **| **Click** |
+| **services**| **Click** |
 ----|-----
 | **Watch Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)|
 | **Translate Video** |[ **Click** ](https://github.com/GhalaSami/PROJECT/wiki/Translate)|
