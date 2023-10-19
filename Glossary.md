@@ -1,5 +1,5 @@
 ### Summary
-**We are here to make complex terms more accessible and understandable for you.**
+We are here to make complex terms more accessible and understandable for you.
      
 ***
 | Terms  | The meaning |
