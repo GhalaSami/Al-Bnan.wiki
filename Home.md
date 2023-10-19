@@ -18,5 +18,6 @@
 | [**Features**](https://github.com/GhalaSami/PROJECT/wiki/Features)  |:two:|
 | [**How the processes work**](https://github.com/GhalaSami/PROJECT/wiki/How-the-processes-work)  |:three:|
 | [**For more details**](https://github.com/GhalaSami/PROJECT/wiki/For-more-details)  |:four:|
+| [**Here to help!**](https://github.com/GhalaSami/PROJECT/wiki/Here-to-help!)  |:five:|
 
 
