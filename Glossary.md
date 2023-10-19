@@ -1,7 +1,7 @@
 ### Summary
 **We are here to make complex terms more accessible and understandable for you.**
      
-
+***
 | Terms  | The meaning |
 |------------ | ------------- |
 |**3D Avatar**| A lifelike digital character with depth and dimension. |
