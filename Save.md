@@ -1,5 +1,5 @@
 ###  **Summary**
-**The saving process enables you to download video clips in a list after they have gone through the process of translation into sign language, in addition to allowing you to record the video.**
+The saving process enables you to download video clips in a list after they have gone through the process of translation into sign language, in addition to allowing you to record the video.
 
 ###  **Prerequisites**
 * Make sure you have enough space on your device to download the clip translated into sign language.
