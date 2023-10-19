@@ -18,9 +18,13 @@
 ### **Translate Voice to ArSL**
 
 1. The translation process begins by taking the audio and converting it into text.
+
 2. It takes the text and removes unnecessary elements.
+
 3. It captures the words, analyzes them, and returns them to their original form to simplify the text.
+
 4. It rephrases the sentence.
+
 5. Then it goes for the search.
 
 ***
