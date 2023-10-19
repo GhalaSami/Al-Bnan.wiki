@@ -19,7 +19,4 @@
 | [**How the processes work**](https://github.com/GhalaSami/PROJECT/wiki/How-the-processes-work)  |3|
 | [**For more details**](https://github.com/GhalaSami/PROJECT/wiki/For-more-details)  |4|
 
-* [**Read Me**](https://github.com/GhalaSami/PROJECT/wiki/Read-Me)
-* [**Task**](https://github.com/GhalaSami/PROJECT/wiki/Task)
-* [**Reference**](https://github.com/GhalaSami/PROJECT/wiki/Reference)
 
