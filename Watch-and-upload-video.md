@@ -27,12 +27,13 @@
 - **The video you want to watch appears on the interface.**
 
 # Example
->![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7854.jpeg)
+
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_7854.jpeg"  width="500" height="600"> 
 >These steps provide an example to help you choose the video and upload it to watch.
 
 ***
 
->![image](https://github.com/GhalaSami/PROJECT/blob/main/IMG_7853.jpeg)
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_7853.jpeg"  width="500" height="600">
 >These steps include an example that shows you how to put the video link on the screen to watch it.
 
 
