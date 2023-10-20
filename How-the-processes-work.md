@@ -1,6 +1,8 @@
  **If you are interested in providing more details or if you have specific questions about how a feature works, this page takes you through all the hidden processes and conditions necessary to make the feature work, describing it step by step.**
 
 
+***
+
 
 
 
@@ -21,6 +23,8 @@
 6. If no additional voice is discovered, the translation process comes to an end.
 
 
+***
+
 ### **Translate Voice to ArSL:**
 
 ###  **Steps:**
@@ -36,6 +40,8 @@
 5. Then it goes for the search.
 
 
+
+***
 
 
 ###   **Search**
