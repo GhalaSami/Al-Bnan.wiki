@@ -14,10 +14,12 @@ Al-Banan is a PC-based application that translates videos into Arabic sign langu
 
 ###  Example
 <div align="left">
-<a href="https://www.youtube.com/watch?v=LTDsgd0ytbE">
-<img src="https://img.youtube.com/vi/LTDsgd0ytbE/0.jpg" style="width:100%;">
+<a href="https://youtu.be/GbKVI-diF9U">
+<img src="https://img.youtu.be/GbKVI-diF9U.jpg" style="width:100%;">
 </a> </div>
-***
+
+*** 
+
 :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki)**
 
 
