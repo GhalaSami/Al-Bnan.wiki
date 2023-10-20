@@ -5,3 +5,9 @@
 ### **The video I chose for translation doesn't work.**
 
 If you face this issue, make sure to check that the link is complete and verify your internet connection.
+
+### **The 3D avatar does not represent sign language after I upload the video.**
+
+Ensure the video you've uploaded has sound so the 3D character can translate it into sign language.
+
+Ensure the video you've uploaded has sound so the 3D character can translate it into sign language.
