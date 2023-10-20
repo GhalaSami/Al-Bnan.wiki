@@ -2,10 +2,9 @@
 
 * [**Glossary**](https://github.com/GhalaSami/PROJECT/wiki/Glossary)
 * [**FAQ**](https://github.com/GhalaSami/PROJECT/wiki/FAQ)
-* [**Contact us**](mailto:albanandoc@gmail.com)
+* [**Common user mistakes**](https://github.com/GhalaSami/PROJECT/wiki/Common-user-mistakes)
 * [**Contact us**](mailto:albanandoc@gmail.com)
 
-https://github.com/GhalaSami/PROJECT/wiki/Common-user-mistakes
 
 
 ***                    
