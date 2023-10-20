@@ -9,8 +9,7 @@ We are here to make complex terms more accessible and understandable for you.
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
 |**PC-based**| is software designed to run on a computer and perform specific tasks or functions.|
-
-
+|**app**|is short for "application”.|
 
 ***     
  :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Here-to-help!)**
