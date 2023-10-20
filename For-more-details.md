@@ -21,7 +21,7 @@ Al-Banan is a special tool that uses technology to immediately translate spoken 
 
 * **Recording and Saving:** You can record the translated video. When you're done, it saves to your computer so you can watch it again later
 
-* **In conclusion, the "AlBanan" application uses advanced language and technology to make videos more accessible for Arab deaf people. It helps them understand and interact with different kinds of videos. This is not just help with learning, but also makes it easier for them to connect with others.**
+* **In conclusion, the "Al-Banan" application uses advanced language and technology to make videos more accessible for Arab deaf people. It helps them understand and interact with different kinds of videos. This is not just help with learning, but also makes it easier for them to connect with others.**
 
 ***
 
