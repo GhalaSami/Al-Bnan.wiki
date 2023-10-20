@@ -3,7 +3,7 @@ In the translation process, we have several stages to convert audio into a visua
 
 ##  Prerequisites
 
-* Please ensure that you provide the online video or Upload a video for the translation process to be carried out.
+* Make sure to provide either an online video or upload a video for the translation process to be carried out.
 
 ##  Steps
 To Translation the videos, follow these steps:
