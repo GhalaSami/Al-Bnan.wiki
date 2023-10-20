@@ -11,9 +11,6 @@
 | [**How to show a video.**](https://github.com/GhalaSami/PROJECT/wiki/Show)  |
 | [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)  |
 
-https://github.com/GhalaSami/PROJECT/wiki/Translate
-
-
 
 
 
