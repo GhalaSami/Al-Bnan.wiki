@@ -6,14 +6,12 @@
 | Services |
 | -------------|
 | [**How to watch a video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  |
-| Content Cell  |
+| [**How to upload video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  |
+| [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)  |
+| [**How to show a video.**](https://github.com/GhalaSami/PROJECT/wiki/Show)  |
 
 
-*
-* [**How to translate Video.**](https://github.com/GhalaSami/PROJECT/wiki/Translate)
-* [**How to upload video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)
-* [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)
-* [**How to show a video.**](https://github.com/GhalaSami/PROJECT/wiki/Show)
+
 
 
 
