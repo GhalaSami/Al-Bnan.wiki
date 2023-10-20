@@ -1,5 +1,5 @@
 ### **Summary**
-From this step, you can choose the translated clip, then display it and watch it.
+From this step, you can choose the translated video, then display it and watch it.
 
 ###  **Prerequisites**
 * You must have one or several previous videos that you have previously translated.
