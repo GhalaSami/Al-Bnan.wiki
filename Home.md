@@ -6,7 +6,7 @@ https://github.com/GhalaSami/PROJECT/blob/main/8E1DB049-CEA6-4E6E-958F-B048A7E08
 </p>
 
 
-**This application serves the Arab deaf and hearing-impaired people. It is called "Al-Banan" and translates Arabic video content to sign language using an animated three-dimensional avatar in real-time.**
+**This application serves the Arab deaf and hearing-impaired people. It is called "Al-Banan" and translates Arabic video content to sign language using an animated 3D avatar in real-time.**
 
 ***
 
