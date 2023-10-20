@@ -5,7 +5,7 @@
  - Is serves the Arab deaf people to translates Arabic video content to sign language using an animated three-dimensional avatar in real-time.
 
 
-#### How to save the translation ?
+**How to save the translation ?**
 
  1. Click the translation recording icon to start recording the translated clip with the sign language avatar.
 
