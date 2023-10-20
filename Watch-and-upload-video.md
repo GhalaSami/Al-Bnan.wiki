@@ -1,18 +1,18 @@
 
-# Summary
-This service shows you instructions that enable you to use two different video formats to place in the program: Watch video online and upload video.
+###   Summary
+This service shows you instructions that enable you to use two different video formats to place in the Application, Watch video online and upload video.
 
-# Prerequisites
-* Downloads the AL Banan Application.
+###  Prerequisites
+* Downloads the Al-Banan Application.
 * Uses a smart device: Smartphone or tablet.
 * Has an internet connection: A good connection for data downloading.
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 
-# Steps
+### Steps
 1. Click on the "Start" button.
-    * To access the application's features menu.
+    * To access the application features menu.
 
-2. Choose either the 'watch video' interface or the 'upload video' interface.
+2. Choose either the "watch video" interface or the "upload video" interface.
     * If you choose to watch video online, paste the video URL inside the interface.
     * If you choose to upload the video, click the video selection and add the video you want.
 
@@ -23,10 +23,10 @@ This service shows you instructions that enable you to use two different video f
     * To learn how to start translating a video, [click here](https://github.com/GhalaSami/PROJECT/wiki/Translate).
 
 
-# Results
+### Results
 - **The video you want to watch appears on the interface.**
 
-# Example
+### Example
 
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2092.jpeg"  width="300" height="500">.                                                                                                                               
 > **These steps provide an example to help you choose the video and upload it to watch.**
