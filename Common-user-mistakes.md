@@ -2,6 +2,6 @@
 
 ## **General Al-bana problems:**
 
-### **The video you choose for translation isn't working.**
+### **The video I chose for translation doesn't work.**
 
 If you face this issue, make sure to check that the link is complete and verify your internet connection.
