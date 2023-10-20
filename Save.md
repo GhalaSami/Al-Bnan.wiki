@@ -15,7 +15,7 @@ To save the list of translated videos, follow these steps:
 
 3. Save the translated video after completing the recording.
 
-4. Click on the translated videos icon.
+4. Click on the translated videos button.
    * To access the list of translated videos.
 
 ###  **Results**
