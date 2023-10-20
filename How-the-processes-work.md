@@ -274,6 +274,32 @@ You have a dictionary file that supports the Arabic language to facilitate text 
 
 ***
 
+### **Save translate video list:**
+
+###  **Steps:**
+
+1. Click the start recording button.
+
+2. When the video ends, recording will stop.
+
+3. The video is automatically saved in the list of translated videos.
+
+***
+
+### **Show translate video list:**
+
+###  **Steps:**
+
+1. To request translated video list.
+
+2. Select translated videos to play.
+
+3. Click on the video screen to play.
+
+
+***
+
+
 ### **Conclusion:**
 
 * This process explains how the program translates videos. It starts with user-uploaded or online videos. The program listens, translates, and simultaneously, the 3D avatar in Arabic Sign Language (ArSL). It checks for more voices, re-listening if necessary, and concludes once all voices are processed. The translation process includes audio-to-text conversion, simplification, and a specific search method. This ensures accurate representation in ArSL, benefiting the deaf and hard of hearing people.
