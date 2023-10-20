@@ -7,8 +7,8 @@
 | -------------|
 | [**How to watch a video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  |
 | [**How to upload video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  |
-| [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)  |
 | [**How to show a video.**](https://github.com/GhalaSami/PROJECT/wiki/Show)  |
+| [**How to save a video.**](https://github.com/GhalaSami/PROJECT/wiki/Save)  |
 
 
 
