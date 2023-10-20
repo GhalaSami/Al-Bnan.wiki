@@ -18,7 +18,7 @@ It's very simple! You can access it by clicking the List of Translated Videos bu
 The application currently offers translation in Arabic only .
 
 #### Still have questions? 
-Send an email to us.
+Send an **[email to us.](mailto:albanandoc@gmail.com)**    
 
 
  ***
