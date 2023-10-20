@@ -1,6 +1,6 @@
 
 ###   Summary
-This service shows you instructions that enable you to use two different video formats to place in the Application, Watch video online and upload video.
+This service shows you instructions that enable you to use two different video formats to place in the Application, Watch video online or upload video.
 
 ###  Prerequisites
 * Downloads the Al-Banan Application.
