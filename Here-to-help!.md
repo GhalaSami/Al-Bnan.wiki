@@ -3,6 +3,9 @@
 * [**Glossary**](https://github.com/GhalaSami/PROJECT/wiki/Glossary)
 * [**FAQ**](https://github.com/GhalaSami/PROJECT/wiki/FAQ)
 * [**Contact us**](mailto:albanandoc@gmail.com)
+* [**Contact us**](mailto:albanandoc@gmail.com)
+
+https://github.com/GhalaSami/PROJECT/wiki/Common-user-mistakes
 
 
 ***                    
