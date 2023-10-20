@@ -15,8 +15,8 @@ Al-Banan is a PC-based application that translates videos into Arabic sign langu
 ###  Example
 
 <div align="left">
-<a href="https://youtu.be/GbKVI-diF9U">
-<img src="https://img.youtu.be/GbKVI-diF9U.jpg" style="width:100%;">
+<a href="https://youtu.be/gqO4dZMS16A">
+<img src="https://img.youtu.be/gqO4dZMS16A.jpg" style="width:100%;">
 </a> </div>
 
 *** 
