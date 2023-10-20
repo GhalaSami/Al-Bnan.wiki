@@ -13,14 +13,12 @@ Yes. Your device must be connected to the internet. This is a common need for al
 Use a smart device, such as a smartphone or tablet.
 
 #### Still have questions? 
-Send an email to
+Send an email to us.
 
 #### How to use translation history?
-
-It's very simple! You can access it by clicking on the button Translated videos. 
+It's very simple! You can access it by clicking the List of Translated Videos button.
 
 #### Does the application support languages other than Arabic?
-
 The application currently offers translation in Arabic only .
 
  ***
