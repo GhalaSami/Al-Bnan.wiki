@@ -4,7 +4,7 @@ We are here to make complex terms more accessible and understandable for you.
 ***
 | Terms  | The meaning |
 |------------ | ------------- |
-|**3D Avatar**| A lifelike digital character with depth and dimension. |
+|**3D Avatar**| Refers to a digital representation of an object or character depicted in three dimensions. |
 |**Sign Language**| Visual communication through manual movements. |
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
