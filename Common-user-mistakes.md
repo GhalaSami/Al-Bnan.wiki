@@ -1,4 +1,4 @@
-**This page gives you information about possible errors while using Al banan app and offers simple solutions to fix them.**
+**This page gives you information about possible errors while using Al-banan app and offers simple solutions to fix them.**
 
 ## **General Al-bana problems:**
 
