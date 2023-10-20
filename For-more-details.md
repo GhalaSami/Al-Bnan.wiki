@@ -33,7 +33,7 @@ Al-Banan is a special tool that uses technology to immediately translate spoken 
 
 ***
 
-**Icons and their explanations:**
+### **Icons with their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
 |<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50"> | This icon use to start open the application |
