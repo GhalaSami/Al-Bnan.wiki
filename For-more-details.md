@@ -40,7 +40,8 @@ Al-Banan a special computer application for Arab deaf and hearing impaired indiv
 **Icons and their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
-|**3D Avatar**| Refers to a digital representation of an object or character depicted in three dimensions. |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/5A9392B8-8A71-4442-A8ED-72F149AFD7A8.png"  width="30" height="30"> **Al-Banan**
+| Refers to a digital representation of an object or character depicted in three dimensions. |
 |**Sign Language**| Visual communication through manual movements. |
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
