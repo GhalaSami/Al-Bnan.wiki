@@ -2,8 +2,7 @@
 ###   **We are happy to answer all the FAQ about the Al-BNAN application!**
 
 #### Who can use the application?
-The app is designed for people of all ages, including those with hearing impairments or deafness. It's especially beneficial for individuals interested in learning and communicating using ArSL. The Al-Banan application is a great choice for this purpose.
-
+The application can be used by people of all ages, regardless of whether they have a hearing impairment or are deaf. In addition, it's perfect for those who want to learn or communicate in ArSL.
 
 #### Do I need the internet to translate?
 Yes. Your device must be connected to the internet. This is a common need for all the best machine translation systems.
