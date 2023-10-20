@@ -40,13 +40,16 @@ Al-Banan a special computer application for Arab deaf and hearing impaired indiv
 **Icons and their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
-|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50"> 
-| Refers to a digital representation of an object or character depicted in three dimensions. |
-|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50">| Visual communication through manual movements. |
-|**ArSL**| Arabic Sign Language. |
-|**URL**| Web address for internet resources. |
-|**PC-based**| is software designed to run on a computer and perform specific tasks or functions.|
-|**app**|is short for "application”.|
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50"> | This icon use to start open the application |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_35_21%20%D8%B5.png"  width="300" height="50">| It is allow you to choose a video |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_20_12%20%D8%B5.png"  width="300" height="50"> | It display the video Infront of you |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/PHOTO-2023-10-16-23-32-01.jpeg"  width="80" height="60">| The icon take you to the watch video page |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/PHOTO-2023-10-16-23-32-02.jpeg"  width="80" height="60"> | Take you to the Upload page|(https://github.com/GhalaSami/PROJECT/blob/main/PHOTO-2023-10-16-23-32-02.jpeg) |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_23_39%20%D8%B5.png"  width="80" height="60">| By click on the icon you will go to the translated video page |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_20_36%20%D8%B5.png"  width="80" height="60">| This to start translation |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_20_37%20%D8%B5.png"  width="80" height="60"> | This to recording the translation|(https://github.com/GhalaSami/PROJECT/blob/main/PHOTO-2023-10-16-23-32-02.jpeg) |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_00_30%20%D8%B5.png"  width="50" height="80">| This represent the 3D avatar and it will play the translation at the same time |
+
 
 
 
