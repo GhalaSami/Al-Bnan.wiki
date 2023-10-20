@@ -8,6 +8,8 @@ From this step, you can choose the translated video, then display it and watch i
 To save the list of translated videos, follow these steps:
 
 1. Enter the list of translated videos.
+   * To access all translated videos.
+
 
 2. Select transleted video  you want to play.
 
