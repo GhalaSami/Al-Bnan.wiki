@@ -3,10 +3,10 @@
 **Our application offers a group of services that help the deaf and hearing-impaired.**
 **Click the service to access it:**
 
-| Services | Click |
-| ------------- | ------------- |
-| [**How to watch a video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Services |
+| -------------|
+| [**How to watch a video.**](https://github.com/GhalaSami/PROJECT/wiki/Watch-and-upload-video)  |
+| Content Cell  |
 
 
 *
