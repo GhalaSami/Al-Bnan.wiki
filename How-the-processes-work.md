@@ -46,16 +46,17 @@
 
 ###   **Search**
 
-This process involves taking the text to be translated, and it relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language.
+This process involves taking the text to be translated and relies on several conditions to determine the type of text. This is done to convert it appropriately into sign language.
 
- You must have a dictionary file that supports the Arabic language to facilitate text searching.
+You have a dictionary file that supports the Arabic language to facilitate text searching.
+
 
 ###   **Steps**
 **Steps for Searching:**
 
 
 
-1. **Take the text to be translated:**
+**1. Take the text to be translated:**
 
    - Check the content of the text.
    - Divide the text into these parts to facilitate searching in the dictionary
@@ -68,24 +69,24 @@ This process involves taking the text to be translated, and it relies on several
 
 
 
-2. **Word file**
+**2. Word file**
 
-1- **Check if Text is a Valid Word:**
+ 1- **Check if Text is a Valid Word:**
 
 * Verify if the input text is a valid word.
 * If it is a valid word, proceed to the next step. 
 
-2- **Search Text in Word File:**
+ 2- **Search Text in Word File:**
 
 * Look for the word in a specified word file
 
-3- **Check Dictionary for Existence:**
+ 3- **Check Dictionary for Existence:**
 
 * If the word is found in the word file:
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step. 
 
-4- **Process Text Found in Dictionary:**
+ 4- **Process Text Found in Dictionary:**
 
 * Send Sign ID to Avatar:
 
@@ -96,7 +97,7 @@ This process involves taking the text to be translated, and it relies on several
 
 **If is not exists in the dictionary, follow the steps below**
 
-5- **Process Text Not Found in Dictionary:**
+ 5- **Process Text Not Found in Dictionary:**
 
 * Split Word to Letters:
      * Break the word into individual letters.
@@ -113,7 +114,7 @@ This process involves taking the text to be translated, and it relies on several
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- **Finish Process:**
+ 6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -121,25 +122,25 @@ This process involves taking the text to be translated, and it relies on several
     * Go search in the verb file.
 
 
-3. **Verb file**
+**3. Verb file**
 
-1- **Check if Text is a Valid Verb:**
+ 1- **Check if Text is a Valid Verb:**
 
 * Verify if the input text is a valid Verb .
 * If it is a valid Verb , proceed to the next step.
 
-2- **Search Text in Verb File:**
+ 2- **Search Text in Verb File:**
 
 * Look for the Verb in a specified Verb file
 
-3- **Check Dictionary for Existence:**
+ 3- **Check Dictionary for Existence:**
 
 * If the Verb is found in the Verb file:
 
      * Verify if it exists in the dictionary.
      * If it does, proceed to the next step.
 
-4- **Process Text Found in Dictionary:**
+ 4- **Process Text Found in Dictionary:**
 
 * Send Sign ID to Avatar:
 
@@ -151,7 +152,7 @@ This process involves taking the text to be translated, and it relies on several
 
 **If is not exists in the dictionary, follow the steps below.**
 
-5- **Process Text Not Found in Dictionary:**
+ 5- **Process Text Not Found in Dictionary:**
 
 * Split Verb to Letters:
      * Break the word into individual letters.
@@ -164,7 +165,7 @@ This process involves taking the text to be translated, and it relies on several
 * Continue Searching if Letters Remain:
     * If there are more letters to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- **Finish Process:**
+ 6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -173,14 +174,14 @@ This process involves taking the text to be translated, and it relies on several
 
 
 
-4. **Compound Word file**
+**4. Compound Word file**
 
-1- **Check if Text is a Valid Compound Word:**
+ 1- **Check if Text is a Valid Compound Word:**
 
 * Verify if the input text is a valid Compound Word.
 * If it is a valid Compound Word, proceed to the next step.
 
-2- **Search Text in Compound Word File:**
+ 2- **Search Text in Compound Word File:**
 
 * Look for the Compound Word in a specified Compound Word file.
 
@@ -194,18 +195,18 @@ This process involves taking the text to be translated, and it relies on several
     * Go search in the digit file.
 
 
-5. **Digit file**
+**5. Digit file**
 
-1- **Check if Text is a Valid Digit :**
+ 1- **Check if Text is a Valid Digit :**
 
 * Verify if the input text is a valid Digit .
 * If it is a valid word, proceed to the next step.
  
-2- **Search Text in Digit File:**
+ 2- **Search Text in Digit File:**
 
 * Look for the Digit in a specified word file
 
-3- **Check Dictionary for Existence:**
+ 3- **Check Dictionary for Existence:**
 
 * If the Digit is found in the Digit file:
 
@@ -224,7 +225,7 @@ This process involves taking the text to be translated, and it relies on several
 
 **If is not exists in the dictionary, follow the steps below**
 
-5- **Process Text Not Found in Dictionary:**
+ 5- **Process Text Not Found in Dictionary:**
 
 * Split Digit to Letters:
 
@@ -244,7 +245,7 @@ This process involves taking the text to be translated, and it relies on several
 
     * If there are more digits to process, repeat the above steps (searching in letter file, sending sign ID, and Avatar representation).
 
-6- **Finish Process:**
+ 6- **Finish Process:**
 
 * When all letters have been processed, exit the loop.
 
@@ -252,14 +253,14 @@ This process involves taking the text to be translated, and it relies on several
 * **Else Condition **(if the text is not found in the Digit file):
     * Go search in the letter file.
 
-6. **Letter file**
+**6. Letter file**
 
-1- **Check if Text is a Valid Letter:**
+ 1- **Check if Text is a Valid Letter:**
 
 * Verify if the input text is a valid letter.
 * If it is a valid letter, proceed to the next step.
 
-2- **Search Text in Letter File:**
+ 2- **Search Text in Letter File:**
 
 * Look for the letter in a specified Letter file.
 
