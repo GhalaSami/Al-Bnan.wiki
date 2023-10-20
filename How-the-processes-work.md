@@ -1,3 +1,9 @@
+ **If you are interested in providing more details or if you have specific questions about how a feature works, this page takes you through all the hidden processes and conditions necessary to make the feature work, describing it step by step.**
+
+
+
+
+
 ###  **How does the program handle the videos for translation:**
 
 ###  **Steps:**
@@ -14,8 +20,10 @@
 
 6. If no additional voice is discovered, the translation process comes to an end.
 
-***
-### **Translate Voice to ArSL**
+
+### **Translate Voice to ArSL:**
+
+###  **Steps:**
 
 1. The translation process begins by taking the audio and converting it into text.
 
@@ -27,7 +35,7 @@
 
 5. Then it goes for the search.
 
-***
+
 
 
 ###   **Search**
@@ -39,7 +47,7 @@ This process involves taking the text to be translated, and it relies on several
 ###   **Steps**
 **Steps for Searching:**
 
-***
+
 
 1. **Take the text to be translated:**
 
@@ -52,7 +60,7 @@ This process involves taking the text to be translated, and it relies on several
 * **Digit file**
 * **Letter file**
 
-***
+
 
 2. **Word file**
 
@@ -106,7 +114,6 @@ This process involves taking the text to be translated, and it relies on several
 * **Else Condition** (if the text is not found in the word file):
     * Go search in the verb file.
 
-***
 
 3. **Verb file**
 
@@ -158,7 +165,7 @@ This process involves taking the text to be translated, and it relies on several
 * **Else Condition** (if the text is not found in the Verb file):
     * Go search in the compound word file.
 
-***
+
 
 4. **Compound Word file**
 
@@ -179,7 +186,7 @@ This process involves taking the text to be translated, and it relies on several
 
 * **Else Condition** (if the text is not found in the Compound word file):
     * Go search in the digit file.
-***
+
 
 5. **Digit file**
 
@@ -239,7 +246,6 @@ This process involves taking the text to be translated, and it relies on several
 * **Else Condition **(if the text is not found in the Digit file):
     * Go search in the letter file.
 
-***
 6. **Letter file**
 
 1- **Check if Text is a Valid Letter:**
@@ -260,5 +266,4 @@ This process involves taking the text to be translated, and it relies on several
      * The Avatar takes the received sign ID and represents it in a meaningful way.
 
 
-***
 :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki)**
