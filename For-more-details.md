@@ -40,9 +40,9 @@ Al-Banan a special computer application for Arab deaf and hearing impaired indiv
 **Icons and their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
-|<img src="https://github.com/GhalaSami/PROJECT/blob/main/5A9392B8-8A71-4442-A8ED-72F149AFD7A8.png"  width="30" height="30"> **Al-Banan**
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50"> 
 | Refers to a digital representation of an object or character depicted in three dimensions. |
-|**Sign Language**| Visual communication through manual movements. |
+|<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50">| Visual communication through manual movements. |
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
 |**PC-based**| is software designed to run on a computer and perform specific tasks or functions.|
