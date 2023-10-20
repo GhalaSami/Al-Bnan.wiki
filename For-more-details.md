@@ -35,8 +35,13 @@ Al-Banan a special computer application for Arab deaf and hearing impaired indiv
 
 * **In conclusion, the "AlBanan" application uses advanced language and technology to make videos more accessible for Arab deaf people. It helps them understand and interact with different kinds of videos. This is not just help with learning, but also makes it easier for them to connect with others.**
 
+***
+
+
+<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video.jpg"  width="900" height="600">
 
 ***
+
 **Icons and their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
