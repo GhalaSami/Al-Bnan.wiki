@@ -8,13 +8,15 @@ The saving process enables you to record videos and download them in a list afte
 
 To save the list of translated videos, follow these steps:
 
-1. Click on the translation recording icon to start recording the translated video.
+1. Click on the translation recording button.
+   * To start recording the translated video.
 
 2. Once the recording process has commenced, you have the option to stop the recording at any point.
 
 3. Save the translated video after completing the recording.
 
-4. To access the list of translated videos, simply click on the translated videos icon.
+4. Click on the translated videos icon.
+   * To access the list of translated videos.
 
 ###  **Results**
 - **You get the translated video in your device's files or on the list of translated videos in the application.**
