@@ -11,14 +11,15 @@ Yes. Your device must be connected to the internet. This is a common need for al
 #### Is my device compatible? 
 Use a smart device, such as a smartphone or tablet.
 
-#### Still have questions? 
-Send an email to us.
-
 #### How to use translation history?
 It's very simple! You can access it by clicking the List of Translated Videos button.
 
 #### Does the application support languages other than Arabic?
 The application currently offers translation in Arabic only .
+
+#### Still have questions? 
+Send an email to us.
+
 
  ***
  :email: **[Contact us](mailto:albanandoc@gmail.com)**.     
