@@ -4,7 +4,7 @@ Al-Banan a special computer application for Arab deaf and hearing impaired indiv
 ***
 ### **Insights**
 
-**Al-Banan is a special tool that uses technology to immediately translate spoken Arabic in videos into Arabic Sign Language (ArSL), which improves the understanding of educational and social content for individuals who are deaf or hearing-impaired**
+**Al-Banan is a special tool that uses technology to immediately translate spoken Arabic in videos into Arabic Sign Language (ArSL), which improves the understanding of educational and social content for individuals who are deaf or hearing-impaired.**
 
 * **Guidelines for Best Results:**
 
