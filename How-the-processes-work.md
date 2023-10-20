@@ -294,7 +294,6 @@ You have a dictionary file that supports the Arabic language to facilitate text 
 
 2. Select translated videos to play.
 
-3. Click on the video screen to play.
 
 
 ***
