@@ -10,6 +10,7 @@ This service shows you instructions that enable you to use two different video f
 
 ## Steps
 **To watch a video or upload a video, follow these steps:**
+![Image](https://github.com/GhalaSami/PROJECT/blob/main/smart_5.png)
 
 
 **This visual to explain this steps:**
