@@ -16,4 +16,4 @@ Make sure that you have enough storage space on your device. We have mentioned i
 
 
 
-:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/AL%E2%80%90BANAN)**
+:rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Here-to-help!)**
