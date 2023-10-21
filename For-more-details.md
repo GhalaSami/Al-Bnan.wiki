@@ -1,13 +1,13 @@
-### **Summary**
+## **Summary**
 
 Al-Banan a special computer application for Arab deaf and hearing impaired individuals. It uses a 3D character to instantly turn Arabic videos into sign language. It's easy: just paste a video link or upload from your computer, click translate, and start recording. This helpful tool converts speech to text, making videos deaf-friendly for better learning and social connections.
 ***
-### **Insights**
+## **Insights**
 
 Al-Banan is a special tool that uses technology to immediately translate spoken Arabic in videos into Arabic Sign Language (ArSL), which improves the understanding of educational and social content for individuals who are deaf or hearing-impaired.
 
 
-### **Theory and Methodology:**
+## **Theory and Methodology:**
 
 * **Text Preparation:** The words in the video are organized to make them easier to work with. This involves breaking them into smaller parts, finding words that go together, and removing punctuation.
 
@@ -32,7 +32,7 @@ Al-Banan is a special tool that uses technology to immediately translate spoken 
 
 ***
 
-### **Icons with their explanations:**
+## **Icons with their explanations:**
 | **Icons** | **Explain** |
 |------------ | ------------- |
 |<img src="https://github.com/GhalaSami/PROJECT/blob/main/Video%20-%20Video%20-%20Google%20Chrome%2005_04_45%2008_34_53%20%D8%B5.png"  width="300" height="50"> | This icon use to start open the application |
