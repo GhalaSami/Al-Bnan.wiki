@@ -24,7 +24,7 @@ The saving process enables you to record videos and download them in a list afte
 - **You get the translated video in your device's files or on the list of translated videos in the application.**
 
 ##  **Example**
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2091.jpeg"  width="300" height="500">.                                                                                                                                                                                                                                                                                                                                                                                                                           
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/3.jpg"  width="300" height="600">.                                                                                                                                                                                                                                                                                                                                                                                                                           
 > **Through these steps you can save and download translated sign language video**
 
 ***
