@@ -1,10 +1,10 @@
-###  **Summary**
+##  **Summary**
 The saving process enables you to record videos and download them in a list after they go through the process of translation into sign language.
 
-###  **Prerequisites**
+##  **Prerequisites**
 * Make sure you have enough space on your device to download the clip translated into sign language.
 
-###  **Steps**
+##  **Steps**
 
 **To save the list of translated videos, follow these steps:**
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/smart3.png)
@@ -20,10 +20,10 @@ The saving process enables you to record videos and download them in a list afte
 4. Click on the translated videos button.
    * To access the list of translated videos.
 
-###  **Results**
+##  **Results**
 - **You get the translated video in your device's files or on the list of translated videos in the application.**
 
-###  **Example**
+##  **Example**
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2091.jpeg"  width="300" height="500">.                                                                                                                                                                                                                                                                                                                                                                                                                           
 > **Through these steps you can save and download translated sign language video**
 
