@@ -9,7 +9,7 @@
 |**ArSL**| Arabic Sign Language. |
 |**URL**| Web address for internet resources. |
 |**PC-based**| is software designed to run on a computer and perform specific tasks or functions.|
-|**app**|is short for "application.|
+|**app**|is short for "application".|
 
 
 
