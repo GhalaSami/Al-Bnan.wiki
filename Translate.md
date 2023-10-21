@@ -25,8 +25,7 @@ In the translation process, we have several stages to convert audio into a visua
 - **You obtain a video translated into sign language.**
 
 ##  Example
-
-
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/4.jpg" width="310" height="600">.   
 >  **These are the steps that should be followed for the translation process**
 
 
