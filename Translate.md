@@ -8,9 +8,11 @@ In the translation process, we have several stages to convert audio into a visua
 ##  Steps
 **To Translation the videos, follow these steps:**
 
->![GIF](https://github.com/GhalaSami/PROJECT/blob/main/smart1.png)
+
+<img src="https://github.com/GhalaSami/PROJECT/blob/main/smart1.png" width="700" height="400">.                                                                          
 
 **This picture shows these steps:**
+
 
 1. Click the "start translation" button. 
    - The process of translation into a 3D avatar begins.
