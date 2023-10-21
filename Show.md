@@ -1,10 +1,10 @@
-### **Summary**
+## **Summary**
 From this step, you can choose the translated video, then display it and watch it.
 
-###  **Prerequisites**
+##  **Prerequisites**
 * You must have one or several previous videos that you have previously translated.
 
-###  **Steps**
+##  **Steps**
 **To save the list of translated videos, follow these steps:**
 
 ![](https://github.com/GhalaSami/PROJECT/blob/main/smart4.png)
@@ -17,10 +17,10 @@ From this step, you can choose the translated video, then display it and watch i
 
 2. Select transleted video  you want to play.
 
-###  **Results**
+##  **Results**
 - **You can watch the translated video that you have chosen.**
 
-###  **Example**
+##  **Example**
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/IMG_2090.jpeg"  width="300" height="400">.                                                                                                        
 > **Here are the steps you can follow to you can choose the translated clip, then display it and watch it** 
 
