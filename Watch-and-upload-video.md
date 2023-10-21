@@ -9,6 +9,9 @@ This service shows you instructions that enable you to use two different video f
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 
 ## Steps
+
+
+**This visual to explain this steps:**
 1. Click on the "Start" button.
     * To access the application features menu.
 
