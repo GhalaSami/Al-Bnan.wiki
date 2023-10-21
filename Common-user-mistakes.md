@@ -14,6 +14,8 @@ Ensure the video you've uploaded has sound so the 3D character can translate it 
 
 Make sure that you have enough storage space on your device. We have mentioned it in the video saving requirements. [Click here ](https://github.com/GhalaSami/PROJECT/wiki/Save)to review it.
 
+When you face a problem that we haven't mentioned here, please contact us.
+
 ***
 
 :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/Here-to-help!)**
