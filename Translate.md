@@ -11,7 +11,7 @@ In the translation process, we have several stages to convert audio into a visua
 
 > <img src="https://github.com/GhalaSami/PROJECT/blob/main/smart1.png" width="600" height="350">.                                                                          
 
-**This SmartArt shows these steps:**
+**This visual to explain this steps:**
 
 
 1. Click the "start translation" button. 
