@@ -7,7 +7,7 @@ From this step, you can choose the translated video, then display it and watch i
 ##  **Steps**
 **To save the list of translated videos, follow these steps:**
 
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/smart4.png"  width="500" height="300">.   
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/smart4.png"  width="600" height="350">.   
 
 **This picture shows these steps:**
 
