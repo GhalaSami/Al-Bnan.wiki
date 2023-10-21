@@ -9,6 +9,7 @@ This service shows you instructions that enable you to use two different video f
 * Ensure that the video to be translated is in Arabic to be consistent with sign language compatibility.
 
 ## Steps
+**To watch a video or upload a video, follow these steps:**
 
 
 **This visual to explain this steps:**
