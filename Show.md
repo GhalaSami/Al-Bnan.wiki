@@ -21,7 +21,7 @@ From this step, you can choose the translated video, then display it and watch i
 - **You can watch the translated video that you have chosen.**
 
 ##  **Example**
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/5.jpg"  width="300" height="600">.                                                                                                        
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/show%20video%20inf.jpg"  width="300" height="600">.                                                                                                        
 > **Here are the steps you can follow to you can choose the translated clip, then display it and watch it** 
 
 
