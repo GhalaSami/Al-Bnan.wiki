@@ -6,16 +6,18 @@ In the translation process, we have several stages to convert audio into a visua
 * Make sure to provide either an online video or upload a video for the translation process to be carried out.
 
 ##  Steps
-To Translation the videos, follow these steps:
+**To Translation the videos, follow these steps:**
 
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/smart1.png)
 
-1. Click the "start translation" button:    
-   - The process of translation into a 3D avatar begins. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Search)
+**This picture shows these steps:**
+
+1. Click the "start translation" button. 
+   - The process of translation into a 3D avatar begins.
 
 2. The video appears on the screen.
-   - To learn how to watch the video. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Show)
-   - if you want to save it video. [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Save)
+   - To learn how to watch the video [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Show).
+   - if you want to save it video [**Click here** ](https://github.com/GhalaSami/PROJECT/wiki/Save).
 
 ##  **Results**
 - **You obtain a video translated into sign language.**
