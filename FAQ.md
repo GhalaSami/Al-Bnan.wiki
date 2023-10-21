@@ -1,5 +1,5 @@
 
-###   **We are happy to answer all the FAQ about the Al-Bnan application!**
+##   **We are happy to answer all the FAQ about the Al-Bnan application!**
 
 #### Who can use the application?
 The application can be used by people of all ages, regardless of whether they have a hearing impairment or are deaf. In addition, it's perfect for those who want to learn or communicate in ArSL.
