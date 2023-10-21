@@ -5,7 +5,10 @@ From this step, you can choose the translated video, then display it and watch i
 * You must have one or several previous videos that you have previously translated.
 
 ###  **Steps**
-To save the list of translated videos, follow these steps:
+**To save the list of translated videos, follow these steps:**
+
+![](https://github.com/GhalaSami/PROJECT/blob/main/smart4.png)
+
 
 1. Enter the list of translated videos.
    * To access all translated videos.
