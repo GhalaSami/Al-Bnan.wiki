@@ -1,10 +1,6 @@
  **If you are interested in providing more details or if you have specific questions about how a feature works, this page takes you through all the hidden processes and conditions necessary to make the feature work, describing it step by step.**
 
-
 ***
-
-
-
 
 ##   **How does the program handle the videos for translation:**
 
@@ -39,10 +35,7 @@
 
 5. Then it goes for the search.
 
-
-
 ***
-
 
 ##   **Search**
 
@@ -294,14 +287,11 @@ You have a dictionary file that supports the Arabic language to facilitate text 
 
 2. Select translated videos to play.
 
-
-
 ***
-
 
 ## **Conclusion:**
 
 * This process explains how the program translates videos. It starts with user-uploaded or online videos. The program listens, translates, and simultaneously, the 3D avatar in Arabic Sign Language (ArSL). It checks for more voices, re-listening if necessary, and concludes once all voices are processed. The translation process includes audio-to-text conversion, simplification, and a specific search method. This ensures accurate representation in ArSL, benefiting the deaf and hard of hearing people.
 
-
+***
 :rewind: **[Go Back](https://github.com/GhalaSami/PROJECT/wiki/AL%E2%80%90BANAN)**
