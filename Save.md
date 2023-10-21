@@ -6,11 +6,10 @@ The saving process enables you to record videos and download them in a list afte
 
 ###  **Steps**
 
+**To save the list of translated videos, follow these steps:**
 >![GIF](https://github.com/GhalaSami/PROJECT/blob/main/smart3.png)
 
-
-To save the list of translated videos, follow these steps:
-
+**This picture shows these steps:**
 1. Click on the translation recording button.
    * To start recording the translated video.
 
