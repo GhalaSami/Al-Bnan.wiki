@@ -16,6 +16,7 @@ The saving process enables you to record videos and download them in a list afte
 2. Once the recording process has commenced, you have the option to stop the recording at any point.
 
 3. Save the translated video after completing the recording.
+   * when you stops the video recorder, the video will be saved automatically into its PC device.
 
 4. Click on the translated videos button.
    * To access the list of translated videos.
