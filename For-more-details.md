@@ -30,6 +30,7 @@ Al-Banan is a special tool that uses technology to immediately translate spoken 
 > **This describes how to use the Al-Bana application, with examples. Additionally, we provide guidelines to help you achieve the desired results.**
 
 
+* If you want to understand the steps separately, you can click here. [Features](https://github.com/GhalaSami/Al-Bnan/wiki/Features) 
 ***
 
 ## **Icons with their explanations:**
