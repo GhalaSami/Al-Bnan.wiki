@@ -9,6 +9,7 @@ From this step, you can choose the translated video, then display it and watch i
 
 ![](https://github.com/GhalaSami/PROJECT/blob/main/smart4.png)
 
+**This picture shows these steps:**
 
 1. Enter the list of translated videos.
    * To access all translated videos.
