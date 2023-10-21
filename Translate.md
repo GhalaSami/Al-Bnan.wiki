@@ -9,7 +9,7 @@ In the translation process, we have several stages to convert audio into a visua
 **To Translation the videos, follow these steps:**
 
 
-<img src="https://github.com/GhalaSami/PROJECT/blob/main/smart1.png" width="700" height="400">.                                                                          
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/smart1.png" width="700" height="400">.                                                                          
 
 **This picture shows these steps:**
 
