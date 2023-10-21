@@ -10,8 +10,7 @@ This service shows you instructions that enable you to use two different video f
 
 ## Steps
 **To watch a video or upload a video, follow these steps:**
-![Image](https://github.com/GhalaSami/PROJECT/blob/main/smart_5.png)
-
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/smart_5.png"  width="600" height="350">.
 
 **This visual to explain this steps:**
 1. Click on the "Start" button.
@@ -33,12 +32,12 @@ This service shows you instructions that enable you to use two different video f
 
 ## Example
 
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/2.jpg"  width="305" height="500">.                                                                                                                               
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/2.jpg"  width="300" height="600">.                                                                                                                               
 > **These steps provide an example to help you choose the video and upload it to watch.**
 
 ***
 
-> <img src="https://github.com/GhalaSami/PROJECT/blob/main/1.jpg"  width="305" height="500">.                                                                    
+> <img src="https://github.com/GhalaSami/PROJECT/blob/main/1.jpg"  width="300" height="600">.                                                                    
 > **These steps include an example that shows you how to put the video link on the screen to watch it.**
 
 
